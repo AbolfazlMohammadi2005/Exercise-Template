@@ -1,0 +1,90 @@
+%---------------------------------------------------
+% Document class: article for textual documents, A4 paper, base font size 16pt
+\documentclass[a4paper,16pt]{article}
+
+% Math packages for advanced equations and symbols
+\usepackage{amsmath, amssymb, amstext}
+
+% Color package for colored text or environments
+\usepackage{xcolor}
+
+% Graphics package for including images
+\usepackage{graphicx}
+
+% Geometry for margin control
+\usepackage{geometry}
+
+% Hyperref for hyperlinks
+\usepackage{hyperref}
+
+% Fancyhdr for header and footer customization
+\usepackage{fancyhdr}
+
+% Set page margins (1 inch from each side)
+\geometry{margin=1in}
+
+% Page style: fancy
+\pagestyle{fancy}
+
+% Clear all header and footer fields
+\fancyhf{}
+
+% Footer: Department of Physics centered
+\chead{\textbf{Department of Physics, K. N. Toosi University of Technology}}
+
+% Footer: centered page number
+\cfoot{\thepage}
+
+
+%---------------------------------------------------
+% Document begins
+%---------------------------------------------------
+\begin{document}
+	
+	% Title page (no header or footer)
+	\thispagestyle{empty}
+	
+	\begin{center}
+		% University logo (image file must exist in project path)
+		\includegraphics[width=0.5\textwidth]{K._N._Toosi_University_of_Technology.png} \\[10pt]
+		
+		% Document title
+		\textbf{\LARGE Title:}\\[20pt]
+		
+		% Academic semester
+		\textbf{\LARGE Semester: }\\[10pt]
+		
+		% Instructor name
+		\textbf{\Large Instructor: }\\[10pt]
+		
+		% Topic of the assignment
+		\textbf{\Large Assignment Topic: }\\[10pt]
+		
+		% Submission deadline
+		\textbf{\Large Submission Deadline: }
+	\end{center}
+	
+	%---------------------------------------------------
+	% Table of contents
+	%---------------------------------------------------
+	\newpage
+	\tableofcontents
+	\newpage
+	
+	%---------------------------------------------------
+	% Assignment sections
+	%---------------------------------------------------
+	
+	\section{Question 1}
+	Write the statement of the first question here.
+	
+	\section{Bonus Question}
+	Write the statement of the bonus question here.
+	
+	\vspace{10pt}
+	Good luck!
+	
+	%---------------------------------------------------
+	% End of Document
+	%---------------------------------------------------
+\end{document}
